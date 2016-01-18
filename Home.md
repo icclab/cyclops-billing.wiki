@@ -1,4 +1,4 @@
-### 1. Bill records
+### Bill records
 **API**: /invoice <br/>
 **URL** `http://IP_Addr:PORT/{context_name}/invoice` <br/>
 **Type**: Get <br/>
